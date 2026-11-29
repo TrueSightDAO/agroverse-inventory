@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:28:43.693Z",
+  "generatedAt": "2026-11-29T03:28:46.405Z",
   "source": "update_store_inventory",
   "skus": [
     {
@@ -121,7 +121,7 @@
       "shipment": "AGL4",
       "farm": "Oscar's Farm, Bahia",
       "imagePath": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
-      "storeInventory": 34
+      "storeInventory": 33
     },
     {
       "productId": "organic-81-dark-chocolate-bar-50g-fazenda-santa-ana-bahia-2023",
