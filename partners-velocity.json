@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T18:46:07.000Z",
+  "generatedAt": "2026-11-30T19:45:02.000Z",
   "source": "sync_partners_velocity",
   "windowsDays": [
     30,
@@ -8,16 +8,12 @@
   ],
   "category_medians": {
     "oscar-bahia-ceremonial-cacao-200g": {
-      "monthly": 0.75,
+      "monthly": 0.667,
       "sample_size": 14
     },
     "8-ounce-organic-cacao-nibs": {
       "monthly": 0.458,
       "sample_size": 6
-    },
-    "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": {
-      "monthly": 1.25,
-      "sample_size": 3
     },
     "taste-of-rainforest-caramelized-cacao-beans": {
       "monthly": 0.25,
@@ -27,16 +23,24 @@
       "monthly": 1.417,
       "sample_size": 3
     },
+    "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": {
+      "monthly": 1.25,
+      "sample_size": 3
+    },
+    "organic-81-dark-chocolate-bar-50g-fazenda-sao-jorge-bahia-2024": {
+      "monthly": 2.5,
+      "sample_size": 1
+    },
     "organic-81-dark-chocolate-bar-50g-fazenda-santa-ana-bahia-2023": {
       "monthly": 1.667,
       "sample_size": 1
     },
-    "organic-81-dark-chocolate-bar-50g-oscar-bahia-2024": {
-      "monthly": 3.333,
+    "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025": {
+      "monthly": 0.167,
       "sample_size": 1
     },
-    "organic-81-dark-chocolate-bar-50g-fazenda-sao-jorge-bahia-2024": {
-      "monthly": 2.5,
+    "organic-81-dark-chocolate-bar-50g-oscar-bahia-2024": {
+      "monthly": 3.5,
       "sample_size": 1
     }
   },
@@ -237,11 +241,11 @@
           "sales_12m_monthly_avg": 0.5,
           "last_sale_date": "2026-11-14",
           "sample_size_sales": 6,
-          "restocks_30d": 0.0,
-          "restocks_90d": 129.0,
-          "restocks_12m_monthly_avg": 12.5,
-          "last_restock_date": "2026-10-14",
-          "sample_size_restocks": 22
+          "restocks_30d": 19.0,
+          "restocks_90d": 148.0,
+          "restocks_12m_monthly_avg": 14.083,
+          "last_restock_date": "2026-11-26",
+          "sample_size_restocks": 23
         },
         "ceremonial-cacao-fazenda-santa-ana-2023-200g": {
           "sales_30d": 0.0,
@@ -281,7 +285,7 @@
         },
         "organic-81-dark-chocolate-bar-50g-fazenda-sao-jorge-bahia-2024": {
           "sales_30d": 2.0,
-          "sales_90d": 8.0,
+          "sales_90d": 5.0,
           "sales_12m_monthly_avg": 1.167,
           "last_sale_date": "2026-11-06",
           "sample_size_sales": 14,
@@ -292,16 +296,28 @@
           "sample_size_restocks": 26
         },
         "organic-81-dark-chocolate-bar-50g-oscar-bahia-2024": {
-          "sales_30d": 0.0,
-          "sales_90d": 0.0,
-          "sales_12m_monthly_avg": 3.333,
-          "last_sale_date": "2026-07-14",
-          "sample_size_sales": 40,
+          "sales_30d": 2.0,
+          "sales_90d": 2.0,
+          "sales_12m_monthly_avg": 3.5,
+          "last_sale_date": "2026-11-06",
+          "sample_size_sales": 42,
           "restocks_30d": 0.0,
           "restocks_90d": 0.0,
           "restocks_12m_monthly_avg": 0.583,
           "last_restock_date": "2026-07-14",
           "sample_size_restocks": 1
+        },
+        "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025": {
+          "sales_30d": 2.0,
+          "sales_90d": 2.0,
+          "sales_12m_monthly_avg": 0.167,
+          "last_sale_date": "2026-11-06",
+          "sample_size_sales": 2,
+          "restocks_30d": 0,
+          "restocks_90d": 0,
+          "restocks_12m_monthly_avg": 0,
+          "last_restock_date": null,
+          "sample_size_restocks": 0
         },
         "oscar-bahia-ceremonial-cacao-200g": {
           "sales_30d": 0.0,
@@ -311,9 +327,9 @@
           "sample_size_sales": 10,
           "restocks_30d": 0.0,
           "restocks_90d": 0.0,
-          "restocks_12m_monthly_avg": 5.25,
+          "restocks_12m_monthly_avg": 2.083,
           "last_restock_date": "2026-06-18",
-          "sample_size_restocks": 27
+          "sample_size_restocks": 25
         },
         "taste-of-rainforest-caramelized-cacao-beans": {
           "sales_30d": 0.0,
@@ -416,9 +432,9 @@
           "sample_size_sales": 8,
           "restocks_30d": 0.0,
           "restocks_90d": 0.0,
-          "restocks_12m_monthly_avg": 0.833,
+          "restocks_12m_monthly_avg": 0.417,
           "last_restock_date": "2026-04-22",
-          "sample_size_restocks": 10
+          "sample_size_restocks": 5
         }
       }
     },
@@ -571,9 +587,9 @@
           "sample_size_sales": 3,
           "restocks_30d": 0.0,
           "restocks_90d": 0.0,
-          "restocks_12m_monthly_avg": 0.833,
+          "restocks_12m_monthly_avg": 0.0,
           "last_restock_date": "2025-11-27",
-          "sample_size_restocks": 10
+          "sample_size_restocks": 0
         }
       }
     },
@@ -583,7 +599,7 @@
       "partner_type": "Consignment",
       "items": {
         "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": {
-          "sales_30d": 4.0,
+          "sales_30d": 0.0,
           "sales_90d": 4.0,
           "sales_12m_monthly_avg": 1.25,
           "last_sale_date": "2026-10-27",
@@ -595,7 +611,7 @@
           "sample_size_restocks": 0
         },
         "oscar-bahia-ceremonial-cacao-200g": {
-          "sales_30d": 15.0,
+          "sales_30d": 0.0,
           "sales_90d": 15.0,
           "sales_12m_monthly_avg": 1.583,
           "last_sale_date": "2026-10-27",
@@ -621,9 +637,9 @@
           "sample_size_sales": 14,
           "restocks_30d": 0.0,
           "restocks_90d": 0.0,
-          "restocks_12m_monthly_avg": 0.667,
+          "restocks_12m_monthly_avg": 0.333,
           "last_restock_date": "2026-04-22",
-          "sample_size_restocks": 8
+          "sample_size_restocks": 4
         }
       }
     },
