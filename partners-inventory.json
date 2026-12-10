@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:07:33.000Z",
+  "generatedAt": "2026-12-10T22:52:07.000Z",
   "source": "sync_agroverse_store_inventory",
   "partners": {
     "black-king-ilheus": {
@@ -185,7 +185,7 @@
           "productId": "organic-81-dark-chocolate-bar-50g-oscar-bahia-2024",
           "inventory": 1,
           "venueInventory": 1,
-          "onlineInventory": 30,
+          "onlineInventory": 29,
           "availableOnline": true,
           "productName": "81% Organic Dark Chocolate Bar (50g) \u2014 Oscar's Farm, Bahia Brazil, 2024",
           "priceUsd": "10",
