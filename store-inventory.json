@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T23:36:46.000Z",
-  "source": "sync_agroverse_store_inventory",
+  "generatedAt": "2026-12-12T02:28:55.098Z",
+  "source": "update_store_inventory",
   "inventory": {
-    "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": 169,
+    "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": 163,
     "taste-of-rainforest-caramelized-cacao-beans": 0,
     "oscar-bahia-ceremonial-cacao-200g": 0,
     "8-ounce-organic-cacao-nibs": 131,
