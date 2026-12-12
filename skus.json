@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:28:44.159Z",
+  "generatedAt": "2026-12-12T02:28:58.738Z",
   "source": "update_store_inventory",
   "skus": [
     {
@@ -11,7 +11,7 @@
       "shipment": "AGL8",
       "farm": "Paulo",
       "imagePath": "https://agroverse.shop/assets/images/products/la-do-sitio-farm.jpg",
-      "storeInventory": 169
+      "storeInventory": 163
     },
     {
       "productId": "taste-of-rainforest-caramelized-cacao-beans",
