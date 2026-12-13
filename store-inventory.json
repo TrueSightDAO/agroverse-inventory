@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T06:28:57.463Z",
-  "source": "update_store_inventory",
+  "generatedAt": "2026-12-13T21:44:08.000Z",
+  "source": "sync_agroverse_store_inventory",
   "inventory": {
     "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": 162,
     "taste-of-rainforest-caramelized-cacao-beans": 0,
