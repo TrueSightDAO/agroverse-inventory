@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:14:27.000Z",
+  "generatedAt": "2026-12-15T02:47:45.000Z",
   "source": "sync_partners_velocity",
   "windowsDays": [
     30,
@@ -7,12 +7,8 @@
     365
   ],
   "category_medians": {
-    "8-ounce-organic-cacao-nibs": {
-      "monthly": 0.458,
-      "sample_size": 6
-    },
-    "taste-of-rainforest-caramelized-cacao-beans": {
-      "monthly": 0.25,
+    "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": {
+      "monthly": 1.25,
       "sample_size": 3
     },
     "oscar-bahia-ceremonial-cacao-200g": {
@@ -23,20 +19,24 @@
       "monthly": 1.417,
       "sample_size": 3
     },
-    "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": {
-      "monthly": 1.25,
+    "8-ounce-organic-cacao-nibs": {
+      "monthly": 0.5,
+      "sample_size": 5
+    },
+    "taste-of-rainforest-caramelized-cacao-beans": {
+      "monthly": 0.25,
       "sample_size": 3
     },
     "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025": {
       "monthly": 0.167,
       "sample_size": 1
     },
-    "organic-81-dark-chocolate-bar-50g-oscar-bahia-2024": {
-      "monthly": 3.5,
-      "sample_size": 1
-    },
     "organic-81-dark-chocolate-bar-50g-fazenda-sao-jorge-bahia-2024": {
       "monthly": 2.5,
+      "sample_size": 1
+    },
+    "organic-81-dark-chocolate-bar-50g-oscar-bahia-2024": {
+      "monthly": 3.5,
       "sample_size": 1
     },
     "organic-81-dark-chocolate-bar-50g-fazenda-santa-ana-bahia-2023": {
@@ -127,9 +127,9 @@
         "oscar-bahia-ceremonial-cacao-200g": {
           "sales_30d": 0.0,
           "sales_90d": 0.0,
-          "sales_12m_monthly_avg": 0.417,
+          "sales_12m_monthly_avg": 0.333,
           "last_sale_date": "2026-01-11",
-          "sample_size_sales": 5,
+          "sample_size_sales": 4,
           "restocks_30d": 0.0,
           "restocks_90d": 0.0,
           "restocks_12m_monthly_avg": 0.75,
@@ -237,10 +237,10 @@
       "items": {
         "8-ounce-organic-cacao-nibs": {
           "sales_30d": 2.0,
-          "sales_90d": 4.0,
-          "sales_12m_monthly_avg": 0.5,
-          "last_sale_date": "2026-11-14",
-          "sample_size_sales": 6,
+          "sales_90d": 5.0,
+          "sales_12m_monthly_avg": 0.667,
+          "last_sale_date": "2026-12-13",
+          "sample_size_sales": 8,
           "restocks_30d": 19.0,
           "restocks_90d": 148.0,
           "restocks_12m_monthly_avg": 14.083,
@@ -359,9 +359,9 @@
         "8-ounce-organic-cacao-nibs": {
           "sales_30d": 0.0,
           "sales_90d": 0.0,
-          "sales_12m_monthly_avg": 0.167,
+          "sales_12m_monthly_avg": 0.0,
           "last_sale_date": "2025-12-13",
-          "sample_size_sales": 2,
+          "sample_size_sales": 0,
           "restocks_30d": 0.0,
           "restocks_90d": 0.0,
           "restocks_12m_monthly_avg": 0.0,
@@ -630,11 +630,11 @@
       "partner_type": "Consignment",
       "items": {
         "oscar-bahia-ceremonial-cacao-200g": {
-          "sales_30d": 0.0,
-          "sales_90d": 0.0,
-          "sales_12m_monthly_avg": 1.167,
-          "last_sale_date": "2026-04-23",
-          "sample_size_sales": 14,
+          "sales_30d": 9.0,
+          "sales_90d": 9.0,
+          "sales_12m_monthly_avg": 1.75,
+          "last_sale_date": "2026-12-08",
+          "sample_size_sales": 21,
           "restocks_30d": 0.0,
           "restocks_90d": 0.0,
           "restocks_12m_monthly_avg": 0.333,
