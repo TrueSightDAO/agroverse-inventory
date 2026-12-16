@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:28:44.483Z",
+  "generatedAt": "2026-12-16T22:28:49.275Z",
   "source": "update_store_inventory",
   "skus": [
     {
@@ -44,7 +44,7 @@
       "shipment": "AGL4",
       "farm": "Oscar",
       "imagePath": "https://agroverse.shop/assets/images/products/cacao-nibs.jpeg",
-      "storeInventory": 129
+      "storeInventory": 130
     },
     {
       "productId": "organic-criollo-cacao-beans-oscar-farm",
@@ -121,7 +121,7 @@
       "shipment": "AGL4",
       "farm": "Oscar's Farm, Bahia",
       "imagePath": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
-      "storeInventory": 19
+      "storeInventory": 22
     },
     {
       "productId": "organic-81-dark-chocolate-bar-50g-fazenda-santa-ana-bahia-2023",
@@ -165,7 +165,7 @@
       "shipment": "AGL13",
       "farm": "Vivi's Farm",
       "imagePath": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
-      "storeInventory": 31
+      "storeInventory": 22
     },
     {
       "productId": "cacao-mass-bar-500g-ilheus-2024",
