@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:12:25.000Z",
+  "generatedAt": "2026-12-18T12:52:27.000Z",
   "source": "sync_agroverse_store_inventory",
   "partners": {
     "black-king-ilheus": {
@@ -157,7 +157,7 @@
           "productId": "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g",
           "inventory": 130,
           "venueInventory": 130,
-          "onlineInventory": 161,
+          "onlineInventory": 160,
           "availableOnline": true,
           "productName": "Ceremonial Cacao \u2013 La do Sitio Farm, Par\u00e1 Brazil, 2024 (200g)",
           "priceUsd": "30",
