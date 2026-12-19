@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:28:50.238Z",
+  "generatedAt": "2026-12-19T06:28:41.546Z",
   "source": "update_store_inventory",
   "skus": [
     {
@@ -121,7 +121,7 @@
       "shipment": "AGL4",
       "farm": "Oscar's Farm, Bahia",
       "imagePath": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
-      "storeInventory": 10
+      "storeInventory": 8
     },
     {
       "productId": "organic-81-dark-chocolate-bar-50g-fazenda-santa-ana-bahia-2023",
@@ -165,7 +165,7 @@
       "shipment": "AGL13",
       "farm": "Vivi's Farm",
       "imagePath": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
-      "storeInventory": 10
+      "storeInventory": 4
     },
     {
       "productId": "cacao-mass-bar-500g-ilheus-2024",
