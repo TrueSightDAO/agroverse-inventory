@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:52:27.000Z",
+  "generatedAt": "2026-12-19T12:16:30.000Z",
   "source": "sync_agroverse_store_inventory",
   "partners": {
     "black-king-ilheus": {
@@ -157,7 +157,7 @@
           "productId": "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g",
           "inventory": 130,
           "venueInventory": 130,
-          "onlineInventory": 160,
+          "onlineInventory": 158,
           "availableOnline": true,
           "productName": "Ceremonial Cacao \u2013 La do Sitio Farm, Par\u00e1 Brazil, 2024 (200g)",
           "priceUsd": "30",
@@ -185,7 +185,7 @@
           "productId": "organic-81-dark-chocolate-bar-50g-oscar-bahia-2024",
           "inventory": 4,
           "venueInventory": 4,
-          "onlineInventory": 22,
+          "onlineInventory": 8,
           "availableOnline": true,
           "productName": "81% Organic Dark Chocolate Bar (50g) \u2014 Oscar's Farm, Bahia Brazil, 2024",
           "priceUsd": "10",
@@ -199,7 +199,7 @@
           "productId": "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025",
           "inventory": 1,
           "venueInventory": 1,
-          "onlineInventory": 22,
+          "onlineInventory": 4,
           "availableOnline": true,
           "productName": "81% Organic Dark Chocolate Bar (50g) \u2014 Vivi's Farm, Bahia Brazil, 2025",
           "priceUsd": "10",
