@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:28:48.603Z",
+  "generatedAt": "2026-12-20T01:28:44.014Z",
   "source": "update_store_inventory",
   "skus": [
     {
@@ -44,7 +44,7 @@
       "shipment": "AGL4",
       "farm": "Oscar",
       "imagePath": "https://agroverse.shop/assets/images/products/cacao-nibs.jpeg",
-      "storeInventory": 130
+      "storeInventory": 129
     },
     {
       "productId": "organic-criollo-cacao-beans-oscar-farm",
