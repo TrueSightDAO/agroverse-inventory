@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:28:53.941Z",
+  "generatedAt": "2026-12-20T23:28:43.211Z",
   "source": "update_store_inventory",
   "skus": [
     {
@@ -165,7 +165,7 @@
       "shipment": "AGL13",
       "farm": "Vivi's Farm",
       "imagePath": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
-      "storeInventory": 3
+      "storeInventory": 2
     },
     {
       "productId": "cacao-mass-bar-500g-ilheus-2024",
