@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:30:54.000Z",
+  "generatedAt": "2026-12-21T22:18:21.000Z",
   "source": "sync_agroverse_store_inventory",
   "partners": {
     "black-king-ilheus": {
@@ -178,34 +178,6 @@
           "category": "retail",
           "shipment": "AGL4",
           "farm": "Fazenda S\u00e3o Jorge",
-          "imagePath": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
-          "gtin": "860010660263"
-        },
-        {
-          "productId": "organic-81-dark-chocolate-bar-50g-oscar-bahia-2024",
-          "inventory": 4,
-          "venueInventory": 4,
-          "onlineInventory": 8,
-          "availableOnline": true,
-          "productName": "81% Organic Dark Chocolate Bar (50g) \u2014 Oscar's Farm, Bahia Brazil, 2024",
-          "priceUsd": "10",
-          "category": "Retail",
-          "shipment": "AGL4",
-          "farm": "Oscar's Farm, Bahia",
-          "imagePath": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
-          "gtin": "860010660263"
-        },
-        {
-          "productId": "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025",
-          "inventory": 1,
-          "venueInventory": 1,
-          "onlineInventory": 4,
-          "availableOnline": true,
-          "productName": "81% Organic Dark Chocolate Bar (50g) \u2014 Vivi's Farm, Bahia Brazil, 2025",
-          "priceUsd": "10",
-          "category": "retail",
-          "shipment": "AGL13",
-          "farm": "Vivi's Farm",
           "imagePath": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
           "gtin": "860010660263"
         }
