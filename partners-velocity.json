@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:54:38.000Z",
+  "generatedAt": "2026-12-21T16:16:46.000Z",
   "source": "sync_partners_velocity",
   "windowsDays": [
     30,
@@ -7,17 +7,9 @@
     365
   ],
   "category_medians": {
-    "oscar-bahia-ceremonial-cacao-200g": {
-      "monthly": 0.708,
-      "sample_size": 12
-    },
     "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": {
       "monthly": 0.833,
       "sample_size": 5
-    },
-    "taste-of-rainforest-caramelized-cacao-beans": {
-      "monthly": 0.25,
-      "sample_size": 3
     },
     "8-ounce-organic-cacao-nibs": {
       "monthly": 0.5,
@@ -27,6 +19,18 @@
       "monthly": 1.417,
       "sample_size": 3
     },
+    "oscar-bahia-ceremonial-cacao-200g": {
+      "monthly": 0.708,
+      "sample_size": 12
+    },
+    "organic-81-dark-chocolate-bar-50g-fazenda-santa-ana-bahia-2023": {
+      "monthly": 1.667,
+      "sample_size": 1
+    },
+    "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025": {
+      "monthly": 0.167,
+      "sample_size": 1
+    },
     "organic-81-dark-chocolate-bar-50g-fazenda-sao-jorge-bahia-2024": {
       "monthly": 2.5,
       "sample_size": 1
@@ -35,13 +39,9 @@
       "monthly": 3.25,
       "sample_size": 1
     },
-    "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025": {
-      "monthly": 0.167,
-      "sample_size": 1
-    },
-    "organic-81-dark-chocolate-bar-50g-fazenda-santa-ana-bahia-2023": {
-      "monthly": 1.667,
-      "sample_size": 1
+    "taste-of-rainforest-caramelized-cacao-beans": {
+      "monthly": 0.25,
+      "sample_size": 3
     }
   },
   "partners": {
@@ -601,9 +601,9 @@
         "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": {
           "sales_30d": 0.0,
           "sales_90d": 4.0,
-          "sales_12m_monthly_avg": 0.667,
+          "sales_12m_monthly_avg": 0.333,
           "last_sale_date": "2026-10-27",
-          "sample_size_sales": 8,
+          "sample_size_sales": 4,
           "restocks_30d": 10.0,
           "restocks_90d": 10.0,
           "restocks_12m_monthly_avg": 0.833,
