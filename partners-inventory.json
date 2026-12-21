@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:24:59.000Z",
+  "generatedAt": "2026-12-21T15:30:54.000Z",
   "source": "sync_agroverse_store_inventory",
   "partners": {
     "black-king-ilheus": {
@@ -155,9 +155,9 @@
         },
         {
           "productId": "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g",
-          "inventory": 130,
-          "venueInventory": 130,
-          "onlineInventory": 157,
+          "inventory": 100,
+          "venueInventory": 100,
+          "onlineInventory": 127,
           "availableOnline": true,
           "productName": "Ceremonial Cacao \u2013 La do Sitio Farm, Par\u00e1 Brazil, 2024 (200g)",
           "priceUsd": "30",
@@ -199,7 +199,7 @@
           "productId": "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025",
           "inventory": 1,
           "venueInventory": 1,
-          "onlineInventory": 5,
+          "onlineInventory": 4,
           "availableOnline": true,
           "productName": "81% Organic Dark Chocolate Bar (50g) \u2014 Vivi's Farm, Bahia Brazil, 2025",
           "priceUsd": "10",
@@ -369,6 +369,42 @@
         }
       ]
     },
+    "sacred-earth-farms": {
+      "items": [
+        {
+          "productId": "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g",
+          "inventory": 10,
+          "venueInventory": 10,
+          "onlineInventory": 127,
+          "availableOnline": true,
+          "productName": "Ceremonial Cacao \u2013 La do Sitio Farm, Par\u00e1 Brazil, 2024 (200g)",
+          "priceUsd": "30",
+          "category": "retail",
+          "shipment": "AGL8",
+          "farm": "Paulo",
+          "imagePath": "https://agroverse.shop/assets/images/products/la-do-sitio-farm.jpg",
+          "gtin": "860010660232"
+        }
+      ]
+    },
+    "secrets-of-garden-slo": {
+      "items": [
+        {
+          "productId": "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g",
+          "inventory": 10,
+          "venueInventory": 10,
+          "onlineInventory": 127,
+          "availableOnline": true,
+          "productName": "Ceremonial Cacao \u2013 La do Sitio Farm, Par\u00e1 Brazil, 2024 (200g)",
+          "priceUsd": "30",
+          "category": "retail",
+          "shipment": "AGL8",
+          "farm": "Paulo",
+          "imagePath": "https://agroverse.shop/assets/images/products/la-do-sitio-farm.jpg",
+          "gtin": "860010660232"
+        }
+      ]
+    },
     "shuar-design-boutique": {
       "items": [
         {
@@ -408,9 +444,23 @@
     "the-enchanted-forest-boutique": {
       "items": [
         {
-          "productId": "oscar-bahia-ceremonial-cacao-200g",
+          "productId": "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g",
           "inventory": 10,
           "venueInventory": 10,
+          "onlineInventory": 127,
+          "availableOnline": true,
+          "productName": "Ceremonial Cacao \u2013 La do Sitio Farm, Par\u00e1 Brazil, 2024 (200g)",
+          "priceUsd": "30",
+          "category": "retail",
+          "shipment": "AGL8",
+          "farm": "Paulo",
+          "imagePath": "https://agroverse.shop/assets/images/products/la-do-sitio-farm.jpg",
+          "gtin": "860010660232"
+        },
+        {
+          "productId": "oscar-bahia-ceremonial-cacao-200g",
+          "inventory": 4,
+          "venueInventory": 4,
           "onlineInventory": 0,
           "availableOnline": false,
           "productName": "Ceremonial Cacao \u2013 Oscar",
