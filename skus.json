@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:29:04.595Z",
+  "generatedAt": "2026-12-26T03:28:37.049Z",
   "source": "update_store_inventory",
   "skus": [
     {
@@ -176,7 +176,7 @@
       "shipment": "AGL4",
       "farm": "Oscar",
       "imagePath": "https://agroverse.shop/assets/images/products/cacao-mass-bar-500g-1.jpeg",
-      "storeInventory": 37
+      "storeInventory": 35
     }
   ]
 }
