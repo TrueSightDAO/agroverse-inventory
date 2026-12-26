@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:54:07.000Z",
+  "generatedAt": "2026-12-26T13:12:20.000Z",
   "source": "sync_agroverse_store_inventory",
   "partners": {
     "black-king-ilheus": {
@@ -142,9 +142,9 @@
         },
         {
           "productId": "cacao-mass-bar-500g-ilheus-2024",
-          "inventory": 37,
-          "venueInventory": 37,
-          "onlineInventory": 37,
+          "inventory": 35,
+          "venueInventory": 35,
+          "onlineInventory": 35,
           "availableOnline": true,
           "productName": "Cacao Mass Bar \u2013 Oscar's Farm, Bahia Brazil, 2024 (500g)",
           "priceUsd": "60",
