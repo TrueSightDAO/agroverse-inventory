@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-21T22:24:20.000Z",
+  "generated_at": "2026-12-28T17:16:46.000Z",
   "source": "sync_sell_through_report",
   "summary": {
     "total_usa_partners": 18,
     "active_partners": 11,
-    "total_inventory_units": 316.0,
-    "total_sales_monthly": 21.333,
+    "total_inventory_units": 349.0,
+    "total_sales_monthly": 21.417,
     "partners_low_stock": 3
   },
   "by_inventory_type": {
-    "Cacao Mass": {
-      "total_inventory": 185.0,
-      "total_sales_monthly": 12.833,
-      "partner_count": 14,
-      "sku_count": 3
-    },
     "Cacao Nib": {
       "total_inventory": 124.0,
-      "total_sales_monthly": 1.667,
+      "total_sales_monthly": 1.583,
       "partner_count": 6,
       "sku_count": 1
+    },
+    "Cacao Mass": {
+      "total_inventory": 220.0,
+      "total_sales_monthly": 13.0,
+      "partner_count": 14,
+      "sku_count": 4
     },
     "Caramelized Cacao Bean": {
       "total_inventory": 5.0,
@@ -34,13 +34,48 @@
       "sku_count": 2
     },
     "Unknown": {
-      "total_inventory": 2.0,
+      "total_inventory": 0.0,
       "total_sales_monthly": 1.333,
       "partner_count": 1,
       "sku_count": 2
     }
   },
   "partners": [
+    {
+      "partner_id": "green-gulch-farm-zen-center",
+      "partner_name": "Green Gulch Farm Zen Center",
+      "location": "Marin County, California",
+      "partner_type": "Consignment",
+      "inventory_units": 0.0,
+      "sales_monthly": 1.5,
+      "weeks_of_stock": 0.0,
+      "items": [
+        {
+          "sku": "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g",
+          "inventory_type": "Cacao Mass",
+          "sales_monthly": 0.25,
+          "inventory_units": 0.0
+        },
+        {
+          "sku": "oscar-bahia-ceremonial-cacao-200g",
+          "inventory_type": "Cacao Mass",
+          "sales_monthly": 0.25,
+          "inventory_units": 0.0
+        },
+        {
+          "sku": "8-ounce-organic-cacao-nibs",
+          "inventory_type": "Cacao Nib",
+          "sales_monthly": 0.5,
+          "inventory_units": 0.0
+        },
+        {
+          "sku": "taste-of-rainforest-caramelized-cacao-beans",
+          "inventory_type": "Caramelized Cacao Bean",
+          "sales_monthly": 0.5,
+          "inventory_units": 0.0
+        }
+      ]
+    },
     {
       "partner_id": "soha",
       "partner_name": "SOHA - Sanctuary of Healing Arts",
@@ -70,7 +105,7 @@
       "location": "Corvallis, Oregon",
       "partner_type": "Consignment",
       "inventory_units": 0.0,
-      "sales_monthly": 0.5,
+      "sales_monthly": 0.417,
       "weeks_of_stock": 0.0,
       "items": [
         {
@@ -82,42 +117,7 @@
         {
           "sku": "8-ounce-organic-cacao-nibs",
           "inventory_type": "Cacao Nib",
-          "sales_monthly": 0.417,
-          "inventory_units": 0.0
-        }
-      ]
-    },
-    {
-      "partner_id": "green-gulch-farm-zen-center",
-      "partner_name": "Green Gulch Farm Zen Center",
-      "location": "Marin County, California",
-      "partner_type": "Consignment",
-      "inventory_units": 0.0,
-      "sales_monthly": 1.5,
-      "weeks_of_stock": 0.0,
-      "items": [
-        {
-          "sku": "taste-of-rainforest-caramelized-cacao-beans",
-          "inventory_type": "Caramelized Cacao Bean",
-          "sales_monthly": 0.5,
-          "inventory_units": 0.0
-        },
-        {
-          "sku": "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g",
-          "inventory_type": "Cacao Mass",
-          "sales_monthly": 0.25,
-          "inventory_units": 0.0
-        },
-        {
-          "sku": "8-ounce-organic-cacao-nibs",
-          "inventory_type": "Cacao Nib",
-          "sales_monthly": 0.5,
-          "inventory_units": 0.0
-        },
-        {
-          "sku": "oscar-bahia-ceremonial-cacao-200g",
-          "inventory_type": "Cacao Mass",
-          "sales_monthly": 0.25,
+          "sales_monthly": 0.333,
           "inventory_units": 0.0
         }
       ]
@@ -230,16 +230,10 @@
       "partner_name": "Kiki's Cocoa",
       "location": "San Francisco, California",
       "partner_type": "Operator",
-      "inventory_units": 213.0,
-      "sales_monthly": 8.0,
-      "weeks_of_stock": 115.3,
+      "inventory_units": 246.0,
+      "sales_monthly": 8.167,
+      "weeks_of_stock": 130.4,
       "items": [
-        {
-          "sku": "taste-of-rainforest-caramelized-cacao-beans",
-          "inventory_type": "Caramelized Cacao Bean",
-          "sales_monthly": 0.0,
-          "inventory_units": 0.0
-        },
         {
           "sku": "organic-81-dark-chocolate-bar-50g-fazenda-santa-ana-bahia-2023",
           "inventory_type": "Chocolate Bar",
@@ -247,9 +241,15 @@
           "inventory_units": 0.0
         },
         {
-          "sku": "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025",
-          "inventory_type": "Unknown",
+          "sku": "cacao-mass-bar-500g-ilheus-2024",
+          "inventory_type": "Cacao Mass",
           "sales_monthly": 0.167,
+          "inventory_units": 35.0
+        },
+        {
+          "sku": "ceremonial-cacao-fazenda-santa-ana-2023-200g",
+          "inventory_type": "Cacao Mass",
+          "sales_monthly": 0.25,
           "inventory_units": 0.0
         },
         {
@@ -261,8 +261,20 @@
         {
           "sku": "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g",
           "inventory_type": "Cacao Mass",
-          "sales_monthly": 0.083,
+          "sales_monthly": 0.167,
           "inventory_units": 100.0
+        },
+        {
+          "sku": "oscar-bahia-ceremonial-cacao-200g",
+          "inventory_type": "Cacao Mass",
+          "sales_monthly": 0.667,
+          "inventory_units": 0.0
+        },
+        {
+          "sku": "organic-81-dark-chocolate-bar-50g-fazenda-sao-jorge-bahia-2024",
+          "inventory_type": "Unknown",
+          "sales_monthly": 1.167,
+          "inventory_units": 0.0
         },
         {
           "sku": "8-ounce-organic-cacao-nibs",
@@ -271,21 +283,15 @@
           "inventory_units": 111.0
         },
         {
-          "sku": "organic-81-dark-chocolate-bar-50g-fazenda-sao-jorge-bahia-2024",
-          "inventory_type": "Unknown",
-          "sales_monthly": 1.167,
-          "inventory_units": 2.0
-        },
-        {
-          "sku": "oscar-bahia-ceremonial-cacao-200g",
-          "inventory_type": "Cacao Mass",
-          "sales_monthly": 0.75,
+          "sku": "taste-of-rainforest-caramelized-cacao-beans",
+          "inventory_type": "Caramelized Cacao Bean",
+          "sales_monthly": 0.0,
           "inventory_units": 0.0
         },
         {
-          "sku": "ceremonial-cacao-fazenda-santa-ana-2023-200g",
-          "inventory_type": "Cacao Mass",
-          "sales_monthly": 0.25,
+          "sku": "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025",
+          "inventory_type": "Unknown",
+          "sales_monthly": 0.167,
           "inventory_units": 0.0
         }
       ]
@@ -300,16 +306,16 @@
       "weeks_of_stock": 181.9,
       "items": [
         {
-          "sku": "taste-of-rainforest-caramelized-cacao-beans",
-          "inventory_type": "Caramelized Cacao Bean",
-          "sales_monthly": 0.0,
-          "inventory_units": 5.0
-        },
-        {
           "sku": "oscar-bahia-ceremonial-cacao-200g",
           "inventory_type": "Cacao Mass",
           "sales_monthly": 0.333,
           "inventory_units": 9.0
+        },
+        {
+          "sku": "taste-of-rainforest-caramelized-cacao-beans",
+          "inventory_type": "Caramelized Cacao Bean",
+          "sales_monthly": 0.0,
+          "inventory_units": 5.0
         }
       ]
     },
@@ -331,19 +337,19 @@
       ]
     },
     {
-      "partner_id": "queen-hippie-gypsy",
-      "partner_name": "Queen Hippie Gypsy",
-      "location": "Downtown Oakland, California",
+      "partner_id": "republic-cafe-and-ming-lounge",
+      "partner_name": "Republic Cafe and Ming Lounge",
+      "location": "Portland, Oregon",
       "partner_type": "Consignment",
-      "inventory_units": 8.0,
+      "inventory_units": 3.0,
       "sales_monthly": 0.0,
       "weeks_of_stock": null,
       "items": [
         {
-          "sku": "oscar-bahia-ceremonial-cacao-200g",
-          "inventory_type": "Cacao Mass",
+          "sku": "8-ounce-organic-cacao-nibs",
+          "inventory_type": "Cacao Nib",
           "sales_monthly": 0.0,
-          "inventory_units": 8.0
+          "inventory_units": 3.0
         }
       ]
     },
@@ -365,19 +371,19 @@
       ]
     },
     {
-      "partner_id": "embodied-blindfold-dance",
-      "partner_name": "Embodied Blindfold Dance",
-      "location": "Eugene, Oregon",
+      "partner_id": "rpm-ninja",
+      "partner_name": "RPM Ninja",
+      "location": "Seattle, Washington",
       "partner_type": "Consignment",
-      "inventory_units": 5.0,
+      "inventory_units": 7.0,
       "sales_monthly": 0.0,
       "weeks_of_stock": null,
       "items": [
         {
-          "sku": "8-ounce-organic-cacao-nibs",
-          "inventory_type": "Cacao Nib",
+          "sku": "oscar-bahia-ceremonial-cacao-200g",
+          "inventory_type": "Cacao Mass",
           "sales_monthly": 0.0,
-          "inventory_units": 5.0
+          "inventory_units": 7.0
         }
       ]
     },
@@ -405,28 +411,11 @@
       ]
     },
     {
-      "partner_id": "rpm-ninja",
-      "partner_name": "RPM Ninja",
-      "location": "Seattle, Washington",
+      "partner_id": "embodied-blindfold-dance",
+      "partner_name": "Embodied Blindfold Dance",
+      "location": "Eugene, Oregon",
       "partner_type": "Consignment",
-      "inventory_units": 7.0,
-      "sales_monthly": 0.0,
-      "weeks_of_stock": null,
-      "items": [
-        {
-          "sku": "oscar-bahia-ceremonial-cacao-200g",
-          "inventory_type": "Cacao Mass",
-          "sales_monthly": 0.0,
-          "inventory_units": 7.0
-        }
-      ]
-    },
-    {
-      "partner_id": "republic-cafe-and-ming-lounge",
-      "partner_name": "Republic Cafe and Ming Lounge",
-      "location": "Portland, Oregon",
-      "partner_type": "Consignment",
-      "inventory_units": 3.0,
+      "inventory_units": 5.0,
       "sales_monthly": 0.0,
       "weeks_of_stock": null,
       "items": [
@@ -434,7 +423,24 @@
           "sku": "8-ounce-organic-cacao-nibs",
           "inventory_type": "Cacao Nib",
           "sales_monthly": 0.0,
-          "inventory_units": 3.0
+          "inventory_units": 5.0
+        }
+      ]
+    },
+    {
+      "partner_id": "queen-hippie-gypsy",
+      "partner_name": "Queen Hippie Gypsy",
+      "location": "Downtown Oakland, California",
+      "partner_type": "Consignment",
+      "inventory_units": 8.0,
+      "sales_monthly": 0.0,
+      "weeks_of_stock": null,
+      "items": [
+        {
+          "sku": "oscar-bahia-ceremonial-cacao-200g",
+          "inventory_type": "Cacao Mass",
+          "sales_monthly": 0.0,
+          "inventory_units": 8.0
         }
       ]
     },

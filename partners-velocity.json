@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:24:16.000Z",
+  "generatedAt": "2026-12-28T17:16:41.000Z",
   "source": "sync_partners_velocity",
   "windowsDays": [
     30,
@@ -11,23 +11,23 @@
       "monthly": 0.708,
       "sample_size": 12
     },
+    "ceremonial-cacao-fazenda-santa-ana-2023-200g": {
+      "monthly": 1.417,
+      "sample_size": 3
+    },
     "8-ounce-organic-cacao-nibs": {
       "monthly": 0.5,
       "sample_size": 5
+    },
+    "taste-of-rainforest-caramelized-cacao-beans": {
+      "monthly": 0.25,
+      "sample_size": 3
     },
     "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": {
       "monthly": 0.833,
       "sample_size": 5
     },
-    "organic-81-dark-chocolate-bar-50g-fazenda-santa-ana-bahia-2023": {
-      "monthly": 1.667,
-      "sample_size": 1
-    },
-    "organic-81-dark-chocolate-bar-50g-oscar-bahia-2024": {
-      "monthly": 3.25,
-      "sample_size": 1
-    },
-    "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025": {
+    "cacao-mass-bar-500g-ilheus-2024": {
       "monthly": 0.167,
       "sample_size": 1
     },
@@ -35,13 +35,17 @@
       "monthly": 2.5,
       "sample_size": 1
     },
-    "ceremonial-cacao-fazenda-santa-ana-2023-200g": {
-      "monthly": 1.417,
-      "sample_size": 3
+    "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025": {
+      "monthly": 0.167,
+      "sample_size": 1
     },
-    "taste-of-rainforest-caramelized-cacao-beans": {
-      "monthly": 0.25,
-      "sample_size": 3
+    "organic-81-dark-chocolate-bar-50g-oscar-bahia-2024": {
+      "monthly": 3.25,
+      "sample_size": 1
+    },
+    "organic-81-dark-chocolate-bar-50g-fazenda-santa-ana-bahia-2023": {
+      "monthly": 1.667,
+      "sample_size": 1
     }
   },
   "partners": {
@@ -241,11 +245,23 @@
           "sales_12m_monthly_avg": 0.667,
           "last_sale_date": "2026-12-13",
           "sample_size_sales": 8,
-          "restocks_30d": 19.0,
+          "restocks_30d": 0.0,
           "restocks_90d": 148.0,
           "restocks_12m_monthly_avg": 14.083,
           "last_restock_date": "2026-11-26",
           "sample_size_restocks": 23
+        },
+        "cacao-mass-bar-500g-ilheus-2024": {
+          "sales_30d": 2.0,
+          "sales_90d": 2.0,
+          "sales_12m_monthly_avg": 0.167,
+          "last_sale_date": "2026-12-26",
+          "sample_size_sales": 2,
+          "restocks_30d": 0,
+          "restocks_90d": 0,
+          "restocks_12m_monthly_avg": 0,
+          "last_restock_date": null,
+          "sample_size_restocks": 0
         },
         "ceremonial-cacao-fazenda-santa-ana-2023-200g": {
           "sales_30d": 0.0,
@@ -260,11 +276,11 @@
           "sample_size_restocks": 10
         },
         "ceremonial-cacao-paulo-s-la-do-sitio-farm-200g": {
-          "sales_30d": 1.0,
-          "sales_90d": 1.0,
-          "sales_12m_monthly_avg": 0.083,
-          "last_sale_date": "2026-12-01",
-          "sample_size_sales": 1,
+          "sales_30d": 2.0,
+          "sales_90d": 2.0,
+          "sales_12m_monthly_avg": 0.167,
+          "last_sale_date": "2026-12-26",
+          "sample_size_sales": 2,
           "restocks_30d": 0.0,
           "restocks_90d": 169.0,
           "restocks_12m_monthly_avg": 14.083,
@@ -322,9 +338,9 @@
         "oscar-bahia-ceremonial-cacao-200g": {
           "sales_30d": 0.0,
           "sales_90d": 0.0,
-          "sales_12m_monthly_avg": 0.75,
+          "sales_12m_monthly_avg": 0.667,
           "last_sale_date": "2026-06-30",
-          "sample_size_sales": 9,
+          "sample_size_sales": 8,
           "restocks_30d": 0.0,
           "restocks_90d": 0.0,
           "restocks_12m_monthly_avg": 2.083,
@@ -470,9 +486,9 @@
         "8-ounce-organic-cacao-nibs": {
           "sales_30d": 0.0,
           "sales_90d": 0.0,
-          "sales_12m_monthly_avg": 0.417,
+          "sales_12m_monthly_avg": 0.333,
           "last_sale_date": "2026-01-23",
-          "sample_size_sales": 5,
+          "sample_size_sales": 4,
           "restocks_30d": 0,
           "restocks_90d": 0,
           "restocks_12m_monthly_avg": 0,
