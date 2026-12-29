@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:46:25.000Z",
+  "generatedAt": "2026-12-29T15:05:42.000Z",
   "source": "sync_agroverse_store_inventory",
   "partners": {
     "black-king-ilheus": {
@@ -166,6 +166,20 @@
           "farm": "Paulo",
           "imagePath": "https://agroverse.shop/assets/images/products/la-do-sitio-farm.jpg",
           "gtin": "860010660232"
+        },
+        {
+          "productId": "organic-81-dark-chocolate-bar-50g-vivi-jesus-do-deus-bahia-2025",
+          "inventory": 42,
+          "venueInventory": 42,
+          "onlineInventory": 42,
+          "availableOnline": true,
+          "productName": "81% Organic Dark Chocolate Bar (50g) \u2014 Vivi's Farm, Bahia Brazil, 2025",
+          "priceUsd": "10",
+          "category": "retail",
+          "shipment": "AGL13",
+          "farm": "Vivi's Farm",
+          "imagePath": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
+          "gtin": "860010660263"
         }
       ]
     },
